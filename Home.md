@@ -215,8 +215,9 @@ This section is based on renting houses, for other information on buying houses,
  </p>
 </body>
 
+
 </div>
-</details>
+</details> 
 
 		</div>
 	</details>
