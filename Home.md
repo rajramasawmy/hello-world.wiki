@@ -132,7 +132,7 @@ This section is based on renting houses, for other information on buying houses,
 </h2>
 
 <details class="acc-group">
-  <summary class="wb-toggle tgl-tab" data-toggle='{"parent": ".accordion", "group": ".acc-group"}'> <h3>1 North Bethesda, MD</h3> </summary>
+  <summary class="wb-toggle tgl-tab" data-toggle='{"parent": ".accordion", "group": ".acc-group"}'> <strong>1 North Bethesda, MD</strong> </summary>
   <div class="tgl-panel">
 <body>
   <p>
@@ -168,7 +168,7 @@ This section is based on renting houses, for other information on buying houses,
 </details>
 
 <details class="acc-group">
-  <summary class="wb-toggle tgl-tab" data-toggle='{"parent": ".accordion", "group": ".acc-group"}'> <h3>3 Rockville, MD</h3> </summary>
+  <summary class="wb-toggle tgl-tab" data-toggle='{"parent": ".accordion", "group": ".acc-group"}'> <strong>3 Rockville, MD</strong> </summary>
   <div class="tgl-panel">
 <body>
   <p>
@@ -197,7 +197,7 @@ This section is based on renting houses, for other information on buying houses,
 </details>
 
 <details class="acc-group">
-  <summary class="wb-toggle tgl-tab" data-toggle='{"parent": ".accordion", "group": ".acc-group"}'> <h3>11 Silver Spring, MD</h3> </summary>
+  <summary class="wb-toggle tgl-tab" data-toggle='{"parent": ".accordion", "group": ".acc-group"}'> <strong>11 Silver Spring, MD</strong> </summary>
   <div class="tgl-panel">
 <body>
   <p>
