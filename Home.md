@@ -1,3 +1,7 @@
+<!-- Insert Style sheet of choice -->
+<!--<link rel="stylesheet" href="http://www.w3schools.com/lib/w3.css"> -->
+<link rel="stylesheet" href="https://unpkg.com/purecss@0.6.1/build/base-min.css">
+
 <!-- Rajiv Ramasawmy using accordion structure to compactify information
 14th December 2016 - NHBLI FAC test page            -->
 <div class="accordion">
@@ -91,9 +95,9 @@ Taxes for foreigners
         Metrorail- The NIH is located at the Medical Center Station on the Red line.  The NIH offers a Transhare Program that will subsidize the cost of commuting by bus and/or rail up to $255. The cost varies depending on entrance and exit stations with higher cost during peak commute times.
         Metrobus – There are bus stops at all metrorail Stations, at various locations along the NIH perimeter, and throughout the commutable area. Fares are $1.75 for regular routes and $4.00 for express routes.
         Driving – Campus parking passes are free for employees.  However, parking spots can be hard to find after 8:30am and may require parking away from the building you work in.  Note: If you have a parking pass, you cannot participate in the NIH Bicycle Subsidy or Transhare programs and vice versa, but you can switch between the programs on a monthly basis if needed.
-        Further Info-
-        Maps, schedules and more information are available at: https://www.ors.od.nih.gov/pes/dats/transhare/Pages/transhare.aspx
-        For Metrorail and bus, www.wmata.com can help planning and costing.
+      </p><p>Further Info-
+        </p><p>Maps, schedules and more information are available at: <a href="url">https://www.ors.od.nih.gov/pes/dats/transhare/Pages/transhare.aspx</a>
+        </p><p>For Metrorail and bus, <a href="url">www.wmata.com</a> can help planning and costing.
 
       </p>
       </body>
@@ -116,7 +120,11 @@ This section is based on renting houses, for other information on buying houses,
 </p><p>(Other NIH specific: no one uses this: <a href="url">http://www.fedesp.com/classifieds/</a> )
 </p>
 <figure>
-<img src="https://github.com/rajramasawmy/hello-world/blob/master/Hyperlink_wMetro_NIH.jpg?raw=true"alt="Heatmap" width="806" height="720">
+  <!-- Dr Geller!!! Point to figure source-->
+<!--  <img src="C:\Users\ramasawmyr\Documents\2016\FAC\Website\Package\Export Images\Hyperlink_wMetro_NIH.jpg" alt="Heatmap" width="806" height="720"> -->
+
+  <img src="https://github.com/rajramasawmy/hello-world/blob/master/Hyperlink_wMetro_NIH.jpg?raw=true"alt="Heatmap" width="806" height="720">
+
 </figure>
 
 <h2>
@@ -215,9 +223,8 @@ This section is based on renting houses, for other information on buying houses,
  </p>
 </body>
 
-
 </div>
-</details> 
+</details>
 
 		</div>
 	</details>
